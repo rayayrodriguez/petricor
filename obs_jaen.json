@@ -1,1 +1,1 @@
-{"consultado":"2026-12-11T15:15+00:00","hora":"2026-12-11T14:00+00:00","estacion":{"id":"08417","nombre":"Jaén (AEMET)","lat":37.7833,"lon":-3.8,"elev":582},"temperatura":14.5,"rocio":3.2,"humedad":47,"viento":7,"racha":11,"direccion":10,"presion":1023.1,"ww":null}
+{"consultado":"2026-12-11T16:15+00:00","hora":"2026-12-11T15:00+00:00","estacion":{"id":"08417","nombre":"Jaén (AEMET)","lat":37.7833,"lon":-3.8,"elev":582},"temperatura":13.6,"rocio":3.6,"humedad":51,"viento":4,"racha":11,"direccion":360,"presion":1023.1,"ww":null}
